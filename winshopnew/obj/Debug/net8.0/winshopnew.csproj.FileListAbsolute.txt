@@ -1,0 +1,17 @@
+C:\Users\lukasbruzek\source\repos\winshopnew\winshopnew\bin\Debug\net8.0\winshopnew.exe
+C:\Users\lukasbruzek\source\repos\winshopnew\winshopnew\bin\Debug\net8.0\winshopnew.deps.json
+C:\Users\lukasbruzek\source\repos\winshopnew\winshopnew\bin\Debug\net8.0\winshopnew.runtimeconfig.json
+C:\Users\lukasbruzek\source\repos\winshopnew\winshopnew\bin\Debug\net8.0\winshopnew.dll
+C:\Users\lukasbruzek\source\repos\winshopnew\winshopnew\bin\Debug\net8.0\winshopnew.pdb
+C:\Users\lukasbruzek\source\repos\winshopnew\winshopnew\obj\Debug\net8.0\winshopnew.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lukasbruzek\source\repos\winshopnew\winshopnew\obj\Debug\net8.0\winshopnew.AssemblyInfoInputs.cache
+C:\Users\lukasbruzek\source\repos\winshopnew\winshopnew\obj\Debug\net8.0\winshopnew.AssemblyInfo.cs
+C:\Users\lukasbruzek\source\repos\winshopnew\winshopnew\obj\Debug\net8.0\winshopnew.csproj.CoreCompileInputs.cache
+C:\Users\lukasbruzek\source\repos\winshopnew\winshopnew\obj\Debug\net8.0\winshopnew.dll
+C:\Users\lukasbruzek\source\repos\winshopnew\winshopnew\obj\Debug\net8.0\refint\winshopnew.dll
+C:\Users\lukasbruzek\source\repos\winshopnew\winshopnew\obj\Debug\net8.0\winshopnew.pdb
+C:\Users\lukasbruzek\source\repos\winshopnew\winshopnew\obj\Debug\net8.0\winshopnew.genruntimeconfig.cache
+C:\Users\lukasbruzek\source\repos\winshopnew\winshopnew\obj\Debug\net8.0\ref\winshopnew.dll
+C:\Users\lukasbruzek\source\repos\winshopnew\winshopnew\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\lukasbruzek\source\repos\winshopnew\winshopnew\obj\Debug\net8.0\winshopnew.csproj.AssemblyReference.cache
+C:\Users\lukasbruzek\source\repos\winshopnew\winshopnew\obj\Debug\net8.0\winshopnew.csproj.Up2Date
